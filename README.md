@@ -1,0 +1,2 @@
+# SMART-HYDROPONIC-WATER-QUALITY-MONITORING-AND-AUTOMATED-NUTRIENT-MANAGEMENT-SYSTEM
+Hydroponics is a modern agricultural technique where plants grow without soil using nutrient-rich water solutions.Imbalance in nutrients or contamination in water can cause nutrient deficiency, plant diseases, and reduced crop yield.This project presents a Smart Hydroponic Water Quality Monitoring and Automated Nutrient Management System using IoT
